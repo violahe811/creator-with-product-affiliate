@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Creator Live Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- React CDN -->
+  <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+  <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+</head>
+
+<body>
+
+<nav>
+  <button onclick="showSection('creators')">Creators</button>
+  <button onclick="showSection('products')">Products</button>
+  <button onclick="showSection('live')">Live Dashboard</button>
+</nav>
+
+<div id="creators" class="section active">
+  <h1>Creator Dashboard</h1>
+  <p>Manage livestream hosts</p>
+</div>
+
+<div id="products" class="section">
+  <h1>Product List</h1>
+
+  <div class="product" data-price="20">Lipstick - $20</div>
+  <div class="product" data-price="50">Skincare Set - $50</div>
+  <div class="product" data-price="80">Perfume - $80</div>
+</div>
+
+<div id="live" class="section">
+  <div id="react-root"></div>
+</div>
+
+<button id="topBtn" onclick="scrollToTop()">Top</button>
+
+<script src="script.js"></script>
+<script type="text/babel" src="app.js"></script>
+
+</body>
+</html>
